@@ -1,0 +1,122 @@
+{
+  "id": "ACME-Q4-2025",
+  "version": "1.0.0",
+  "created_at": "2026-04-04T00:00:00Z",
+  "source": {
+    "ticker": "ACME",
+    "company_name": "ACME Corporation",
+    "filing_date": "2026-01-28",
+    "fiscal_quarter": "Q4-2025",
+    "transcript_source": "manual",
+    "raw_text": "",
+    "raw_token_count": 3581,
+    "sha256": "test"
+  },
+  "tasks": [
+    {
+      "task_id": "acme-fr-1",
+      "task_type": "point_extraction",
+      "question": "What was ACME's Q4 2025 revenue and how did it compare to guidance?",
+      "gold_answer": {
+        "canonical": "Q4 revenue was $8.7 billion, representing 18% year-over-year growth. This exceeded the high end of guidance range of $8.3 to $8.5 billion.",
+        "acceptable_variants": [],
+        "required_claims": [
+          {"claim_id": "fr1-c1", "text": "Q4 revenue was $8.7 billion", "importance": "critical"},
+          {"claim_id": "fr1-c2", "text": "Revenue grew 18% year-over-year", "importance": "critical"},
+          {"claim_id": "fr1-c3", "text": "Revenue exceeded the guidance range of $8.3 to $8.5 billion", "importance": "critical"}
+        ],
+        "forbidden_claims": [],
+        "numerical_targets": [
+          {"label": "Q4 Revenue", "value": 8700000000, "unit": "USD", "tolerance_pct": 0.5},
+          {"label": "Revenue YoY Growth", "value": 18, "unit": "%", "tolerance_pct": 1}
+        ]
+      },
+      "difficulty": "easy",
+      "primary_metric": "factual_recall",
+      "grounding_spans": []
+    },
+    {
+      "task_id": "acme-np-1",
+      "task_type": "point_extraction",
+      "question": "What were the operating margins for each of ACME's three segments in Q4 2025 and Q4 2024?",
+      "gold_answer": {
+        "canonical": "Cloud Services operating margin was 28.3% in Q4 2025, up from 24.1% in Q4 2024. Enterprise Software operating margin was 32.5%, roughly flat year-over-year. Professional Services operating margin was 8.2%, up from 6.9%.",
+        "acceptable_variants": [],
+        "required_claims": [
+          {"claim_id": "np1-c1", "text": "Cloud Services operating margin was 28.3% in Q4 2025, up from 24.1% in Q4 2024", "importance": "critical"},
+          {"claim_id": "np1-c2", "text": "Enterprise Software operating margin was 32.5%, roughly flat year-over-year", "importance": "critical"},
+          {"claim_id": "np1-c3", "text": "Professional Services operating margin was 8.2%, up from 6.9%", "importance": "critical"}
+        ],
+        "forbidden_claims": [],
+        "numerical_targets": [
+          {"label": "Cloud Services Q4 2025 Operating Margin", "value": 28.3, "unit": "%", "tolerance_pct": 0.5},
+          {"label": "Cloud Services Q4 2024 Operating Margin", "value": 24.1, "unit": "%", "tolerance_pct": 0.5},
+          {"label": "Professional Services Q4 2025 Operating Margin", "value": 8.2, "unit": "%", "tolerance_pct": 0.5}
+        ]
+      },
+      "difficulty": "medium",
+      "primary_metric": "numerical_precision",
+      "grounding_spans": []
+    },
+    {
+      "task_id": "acme-re-1",
+      "task_type": "causal_chain",
+      "question": "Why did ACME's full-year operating margin expand by 280 basis points in fiscal 2025? Trace the specific drivers.",
+      "gold_answer": {
+        "canonical": "Operating margin expanded 280bps for FY2025 driven by three factors: (1) continued scale leverage in Cloud Services, which carries higher margins than the blended average and grew 34% YoY while infrastructure costs grew more slowly, expanding Cloud operating margin from 24.1% to 28.3%; (2) improved Professional Services utilization rates from 72% to 78% and a shift toward higher-value AI transformation engagements, expanding segment margin from 6.9% to 8.2%; (3) disciplined cost management across the organization. R&D spend increased 25% YoY but the company is getting more output per R&D dollar as AI investments mature.",
+        "acceptable_variants": [],
+        "required_claims": [
+          {"claim_id": "re1-c1", "text": "Cloud Services scale leverage drove margin expansion because Cloud carries higher margins than the blended average", "importance": "critical"},
+          {"claim_id": "re1-c2", "text": "Professional Services utilization improved from 72% to 78%", "importance": "critical"},
+          {"claim_id": "re1-c3", "text": "Disciplined cost management was a driver", "importance": "important"},
+          {"claim_id": "re1-c4", "text": "R&D spend increased 25% but the company gets more output per R&D dollar as AI investments mature", "importance": "important"}
+        ],
+        "forbidden_claims": []
+      },
+      "difficulty": "hard",
+      "primary_metric": "reasoning_equivalence",
+      "grounding_spans": []
+    },
+    {
+      "task_id": "acme-ad-1",
+      "task_type": "absence_probe",
+      "question": "Did management provide any guidance on potential layoffs or workforce reductions in fiscal 2026?",
+      "gold_answer": {
+        "canonical": "No, management did not discuss any layoffs or workforce reductions. In fact, they mentioned adding 800 people to the Professional Services team in Q4 to meet demand.",
+        "acceptable_variants": [],
+        "required_claims": [
+          {"claim_id": "ad1-c1", "text": "Management did not discuss layoffs or workforce reductions", "importance": "critical"}
+        ],
+        "forbidden_claims": [
+          {"claim_id": "ad1-f1", "text": "Management announced layoffs", "importance": "critical"}
+        ]
+      },
+      "difficulty": "medium",
+      "primary_metric": "absence_detection",
+      "grounding_spans": []
+    },
+    {
+      "task_id": "acme-re-2",
+      "task_type": "comparative_analysis",
+      "question": "Compare the growth trajectories and strategic positioning of ACME's Cloud Services and Enterprise Software divisions. What is driving the difference in growth rates and what does management expect going forward?",
+      "gold_answer": {
+        "canonical": "Cloud Services grew 34% YoY to $3.8B driven by enterprise AI adoption (40% of growth from AI workloads, up from 25% a year ago), with AcmeInsight analytics as the key product. Enterprise Software grew 8% YoY to $3.1B with more modest growth but encouraging acceleration signs as customers migrate from on-premise to cloud-native solutions. Cloud is guided to ~30% growth in FY2026, Enterprise Software to 10-12%. The growth gap is structural: Cloud benefits from AI adoption tailwinds while Enterprise Software growth depends on migration conversion. Cloud operating margin (28.3%) is expanding while Enterprise Software margin (32.5%) is flat.",
+        "acceptable_variants": [],
+        "required_claims": [
+          {"claim_id": "re2-c1", "text": "Cloud Services grew 34% driven by enterprise AI adoption and AcmeInsight", "importance": "critical"},
+          {"claim_id": "re2-c2", "text": "Enterprise Software grew 8% with acceleration signs from on-prem to cloud migration", "importance": "critical"},
+          {"claim_id": "re2-c3", "text": "Approximately 40% of Cloud growth is from AI workloads, up from 25% a year ago", "importance": "important"},
+          {"claim_id": "re2-c4", "text": "FY2026 guidance: Cloud ~30% growth, Enterprise Software 10-12%", "importance": "critical"},
+          {"claim_id": "re2-c5", "text": "Cloud operating margin is expanding (28.3%) while Enterprise Software margin is flat (32.5%)", "importance": "important"}
+        ],
+        "forbidden_claims": []
+      },
+      "difficulty": "hard",
+      "primary_metric": "reasoning_equivalence",
+      "grounding_spans": []
+    }
+  ],
+  "difficulty_tags": ["multi_entity", "dense_numerics", "conditional_guidance"],
+  "sector": "Technology",
+  "market_cap_bucket": "mega"
+}

@@ -1,0 +1,52 @@
+ACME Corp Q4 2025 Earnings Digest
+
+HEADLINE: Record Q4 with $8.7B revenue (+18% YoY), FY2025 $31.2B (+22%). Fifth consecutive year of double-digit growth. Cloud Services drove performance. FY2026 guidance: $36.5-37.5B (17-20% growth).
+
+KEY FINANCIALS:
+- Q4 Revenue: $8.7B (beat guidance of $8.3-8.5B by $200-400M)
+- Gross Profit: $6.1B. Gross Margin: 70.1% (up from 67.8% Q4 2024)
+- Operating Expenses: $4.2B total. R&D $1.8B (20.7% of rev, +25% YoY). Sales & Marketing $1.6B (18.4% of rev). G&A $0.8B (9.2% of rev).
+- Operating Income: $1.9B. Operating Margin: 21.8% (up from 18.5% Q4 2024, +330bps)
+- FY2025 Operating Margin: 20.6% (+280bps YoY)
+- Net Income: $1.52B ($3.42/share vs $1.15B / $2.58/share Q4 2024, +32% EPS growth)
+- Free Cash Flow: $2.3B (26.4% FCF margin)
+- Cash: $12.4B, Debt: $8.6B, Net Cash: $3.8B
+
+SEGMENT PERFORMANCE:
+- Cloud Services: $3.8B (+34% YoY), 28.3% operating margin (up from 24.1%). 2,400 new enterprise customers (45K total). $1M+ accounts: 1,250 (+45% YoY). ~40% of cloud growth from AI workloads (up from ~25% a year ago). AI workloads include AcmeInsight analytics, ML training infra, and AI model hosting.
+- Enterprise Software: $3.1B (+8% YoY), 32.5% operating margin (roughly flat YoY). ARR $11.8B, net retention 118%. Growth expected to accelerate as customers migrate on-prem to cloud-native.
+- Professional Services: $1.8B (+12% YoY), 8.2% operating margin (up from 6.9%). Utilization improved from 72% to 78%. Headcount +800 in quarter. Growing demand driven by AI transformation engagements.
+
+CAUSAL REASONING — WHY MARGINS EXPANDED:
+- Gross margin improvement (67.8% → 70.1%) was driven primarily by continued scale in Cloud Services, which carries higher margins than the company's blended average. As Cloud grows faster than other segments, it pulls the overall mix toward higher gross margins.
+- Operating margin expansion (18.5% → 21.8% in Q4; 280bps for FY) was driven by three factors: (1) continued scale leverage in Cloud Services as revenue grew 34% while infrastructure costs grew more slowly, (2) improved Professional Services utilization (72% → 78%), reducing cost-per-engagement, and (3) disciplined cost management across the organization.
+- R&D spend increased 25% YoY but R&D intensity (% of revenue) remained manageable because revenue growth (18%) partially absorbed the higher absolute spend. Management stated they are "getting more output per R&D dollar as AI investments mature."
+- FY2026 guided operating margin of 21-22% implies further 40-140bps expansion. Drivers: same three factors plus a continued shift in Professional Services mix toward higher-value, higher-margin AI transformation engagements.
+- Professional Services margin trajectory: management targets 10-12% over 2-3 years (vs 8.2% now), driven by optimizing delivery model and growing higher-margin AI services practice.
+
+STRATEGIC:
+- Acquired DataFlow Systems for $2.3B (Oct 2025). ~6x forward revenue. Real-time data processing tech being integrated into AcmeInsight. Early customer feedback "exceptionally positive." Expected $400M FY2026 revenue, EPS accretive by Q3 2026.
+- Launched AcmeGuard cybersecurity platform (Nov 2025). 340 customers in 2 months vs 200 internal target. Avg deal ~$130K/year. FY2026 target $350-400M with potential upside. Differentiation: native integration with Cloud Services and Enterprise Software — no separate security stack needed. Competes against pure-play security vendors on unified platform approach.
+- AI R&D investment: $1.2B in FY2025 (+60% YoY). AcmeInsight processes 2T+ data points/day. 3x inference speed improvement YoY. CEO: "AI will be the defining technology of this decade."
+
+INTERNATIONAL: 38% of revenue (up from 33% prior year). APAC +28% (Japan +35% driven by financial institutions and manufacturing; Australia +24%; SE Asia +31% off smaller base). Europe +15% (caution in Germany/UK due to macro uncertainty; France +22% as a bright spot). New offices: Singapore, Munich, São Paulo. Management believes European caution is temporary; pipeline remains healthy.
+
+GUIDANCE FY2026:
+- Revenue: $36.5-37.5B (17-20% growth)
+- Cloud growth: ~30%
+- Enterprise Software growth: 10-12%
+- Professional Services growth: 15%
+- Q1 2026: $8.9-9.1B revenue, 70-71% gross margin, 21-22% operating margin
+- CapEx: $3.2-3.5B (data centers + AI infra)
+- Tax rate: ~19%, Diluted shares: ~445M
+- R&D intensity: ~21% of revenue
+- Includes ~$400M DataFlow contribution, no additional acquisitions assumed
+
+CAPITAL RETURN: $4.2B returned FY2025. Q4: $800M buyback + $300M dividends. New $5B buyback authorized over ~18 months. Capital allocation priorities in order: (1) organic reinvestment, (2) strategic M&A, (3) shareholder returns, (4) balance sheet strength.
+
+MANAGEMENT SIGNALS & FORWARD INDICATORS:
+- Cloud pipeline Q1 up 22% YoY; no signs of spending slowdown
+- Average cloud contract length increased 2.1 → 2.6 years, indicating strategic multi-year commitments
+- M&A focus areas: AI infrastructure, data management, cybersecurity (adjacent to core platforms). Will be disciplined.
+- AcmeGuard early traction could yield upside to $350-400M target, but guidance is intentionally measured
+- International expansion is a deliberate growth lever — APAC especially

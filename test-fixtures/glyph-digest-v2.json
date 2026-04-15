@@ -1,0 +1,307 @@
+{
+  "glyph_version": "0.1.0",
+  "digest_id": "glyph:earnings:a7769cb2:1775304182354",
+  "domain": "earnings",
+  "entity": "ACME Corporation",
+  "timestamp": "2026-04-04T12:03:02.354Z",
+  "compression": {
+    "original_tokens": 3581,
+    "digest_tokens": 1105,
+    "ratio": 3.24
+  },
+  "summary": "### 1. SUMMARY\n* Revenue growth was driven by Cloud Services expansion at 34% YoY, reaching $3.8 billion in Q4.\n* Total revenue for Q4 came in at $8.7 billion, representing 18% year-over-year growth.\n* The company expects total revenue in the range of $36.5 to $37.5 billion for fiscal year 2026, representing 17% to 20% growth.\n\n### 2. KEY FINANCIALS\n* Revenue: $8.7 billion (vs prior: $7.4 billion). Reason: Driven by Cloud Services expansion.\n* Gross Margin: 70.1% (vs prior: 67.8%). Reason: Scale in Cloud Services.\n* Operating Margin: 21.8% (vs prior: 18.5%). Reason: Operational efficiencies and optimization of delivery models.\n* Net Income: $1.52 billion (vs prior: $1.15 billion). Reason: Revenue growth and margin expansion.\n* Free Cash Flow: $2.3 billion. Reason: Strong revenue growth and disciplined cost management.\n\n### 3. SEGMENT PERFORMANCE\n* Cloud Services:\n  + Revenue: $3.8 billion, growth: 34% YoY.\n  + Operating Margin: 28.3% (vs prior: 24.1%).\n  + Reason: Strong enterprise adoption of cloud services, driven by AI-powered analytics platform AcmeInsight.\n* Enterprise Software:\n  + Revenue: $3.1 billion, growth: 8% YoY.\n  + Operating Margin: 32.5% (vs prior: 32.5%).\n  + Reason: Modest growth due to migration from on-premise deployments to cloud-native solutions.\n* Professional Services:\n  + Revenue: $1.8 billion, growth: 12% YoY.\n  + Operating Margin: 8.2% (vs prior: 6.9%).\n  + Reason: Improved utilization rates and shift towards higher-value AI transformation engagements.\n\n### 4. WHY MARGINS EXPANDED\n* Gross Margin:\n  + Driver: Scale in Cloud Services.\n  + Mechanism: Cloud revenue grew 34% while infrastructure costs grew more slowly.\n* Operating Margin:\n  + Driver 1: Cloud scale leverage.\n  + Mechanism: Cloud revenue growth outpaced infrastructure cost growth.\n  + Driver 2: Operational efficiencies.\n  + Mechanism: Disciplined cost management and optimization of delivery models.\n* Segment Margins:\n  + Cloud Services: Utilization rates and scale leverage.\n  + Enterprise Software: Stable margins due to modest growth.\n  + Professional Services: Improved utilization rates and mix shift towards higher-margin AI services.\n\n### 5. STRATEGIC\n* Acquisitions:\n  + DataFlow Systems: $2.3 billion, rationale: Enhance AcmeInsight capabilities, integration status: Ongoing, financial impact: Expected to contribute $400 million in revenue in fiscal 2026.\n* New Products:\n  + AcmeGuard: 340 customers in two months, target: $350 to $400 million in revenue in fiscal 2026, differentiation: Integrated cybersecurity platform.\n* R&D Investments:\n  + $1.2 billion in AI research and development, outcomes: 3x improvement in inference speed, processing over 2 trillion data points daily.\n\n### 6. INTERNATIONAL\n* Revenue Mix: 38% international revenue in Q4.\n* Growth by Region:\n  + APAC: 28% YoY growth.\n  + Europe: 15% YoY growth, affected by macroeconomic uncertainty.\n* New Offices: Opened in Singapore, Munich, and São Paulo.\n\n### 7. GUIDANCE\n* Total Revenue: $36.5 to $37.5 billion, representing 17% to 20% growth.\n* Conditions: Includes DataFlow contribution, does not assume additional acquisitions.\n* Segment Growth:\n  + Cloud Services: 30% growth.\n  + Enterprise Software: 10% to 12% growth.\n  + Professional Services: 15% growth.\n* Margin Guidance:\n  + Gross Margin: 70% to 71%.\n  + Operating Margin: 21% to 22%.\n\n### 8. Q&A INSIGHTS\n* James Mitchell: \"We're not seeing a slowdown in cloud spending... The urgency around AI adoption is accelerating.\"\n* David Park: \"We believe there is further room for margin expansion... driven by continued scale leverage in Cloud Services, improving Professional Services utilization, and disciplined cost management.\"\n* James Mitchell on AcmeGuard: \"The product resonates because it integrates natively with our Cloud Services and Enterprise Software platforms... We're targeting $350 to $400 million in AcmeGuard revenue in fiscal 2026.\"\n\n### 9. MANAGEMENT FRAMING\n* James Mitchell: \"Our strategic priorities — leading in cloud, investing in AI, expanding internationally, and entering new markets like cybersecurity.\"\n* David Park: \"Our capital allocation priorities are: reinvesting in organic growth, strategic acquisitions, returning capital to shareholders, and maintaining balance sheet strength.\"\n* Key Quote: \"We believe AI will be the defining technology of this decade, and we are committed to being at the forefront.\" - James Mitchell",
+  "structured_claims": [
+    {
+      "claim": "Cloud revenue grew 34% year-over-year to $3.8 billion in Q4, driven by strong enterprise adoption of our AI-powered analytics platform, AcmeInsight.",
+      "confidence": 1,
+      "type": "causal_relationship"
+    },
+    {
+      "claim": "We expect total revenue in the range of $36.5 to $37.5 billion, representing 17% to 20% growth.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "We expect DataFlow to contribute approximately $400 million in revenue in fiscal year 2026 and be accretive to earnings by Q3 2026.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "We have invested $1.2 billion in AI research and development this fiscal year, a 60% increase over 2024.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "Our AcmeInsight platform now processes over 2 trillion data points daily, and we've seen a 3x improvement in inference speed compared to last year.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "We expect Cloud Services to grow approximately 30%, Enterprise Software to grow 10% to 12%, and Professional Services to grow 15%.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "We see cybersecurity as a significant growth vector going forward, with a revenue target of $350 to $400 million in fiscal 2026 for AcmeGuard.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "Total revenue for Q4 came in at $8.7 billion, representing 18% year-over-year growth.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "We added 2,400 new enterprise customers in the quarter, bringing our total enterprise customer count to over 45,000.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "Customers spending more than $1 million annually with us grew 45% year-over-year to 1,250 accounts.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "We launched AcmeGuard, our new cybersecurity platform, in November, and initial adoption has exceeded our internal projections, with 340 customers in two months, generating $45 million in revenue.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "We returned $1.1 billion to shareholders in Q4 through share repurchases of $800 million and dividends of $300 million.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "We expect gross margin to be approximately 70% to 71%.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "We expect operating margin to be approximately 21% to 22%.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "Capital expenditure for fiscal 2026 is expected to be $3.2 to $3.5 billion, primarily for data center expansion and AI infrastructure.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "Cloud Services delivered an operating margin of 28.3%, up from 24.1% in Q4 2024.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "Enterprise Software operating margin was 32.5%, roughly flat year-over-year.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "We expect Professional Services margins to reach 10% to 12% over the next two to three years as we continue to optimize our delivery model and grow the higher-margin AI services practice.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "Professional Services operating margin was 8.2%, up from 6.9%, reflecting improved utilization rates.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "For the full year, revenue reached $31.2 billion, up 22% compared to fiscal year 2024.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "The Enterprise Software segment delivered $3.1 billion in revenue, up 8% year-over-year.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "Annual recurring revenue for Enterprise Software reached $11.8 billion, with a net retention rate of 118%.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "We expect our effective tax rate to be approximately 19%.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "We expect diluted share count of approximately 445 million shares.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    }
+  ],
+  "entities": [
+    {
+      "name": "ACME Corporation",
+      "type": "company",
+      "mentions": 5
+    },
+    {
+      "name": "James Mitchell",
+      "type": "person",
+      "mentions": 10
+    },
+    {
+      "name": "David Park",
+      "type": "person",
+      "mentions": 5
+    },
+    {
+      "name": "Sarah Chen",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "AcmeInsight",
+      "type": "product",
+      "mentions": 3
+    },
+    {
+      "name": "AcmeGuard",
+      "type": "product",
+      "mentions": 4
+    },
+    {
+      "name": "DataFlow Systems",
+      "type": "company",
+      "mentions": 2
+    },
+    {
+      "name": "Cloud Services",
+      "type": "segment",
+      "mentions": 5
+    },
+    {
+      "name": "Enterprise Software",
+      "type": "segment",
+      "mentions": 4
+    },
+    {
+      "name": "Professional Services",
+      "type": "segment",
+      "mentions": 3
+    },
+    {
+      "name": "AI",
+      "type": "technology",
+      "mentions": 5
+    },
+    {
+      "name": "cybersecurity",
+      "type": "industry",
+      "mentions": 2
+    },
+    {
+      "name": "APAC",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Europe",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Japan",
+      "type": "country",
+      "mentions": 1
+    },
+    {
+      "name": "Australia",
+      "type": "country",
+      "mentions": 1
+    },
+    {
+      "name": "Southeast Asia",
+      "type": "region",
+      "mentions": 1
+    },
+    {
+      "name": "Germany",
+      "type": "country",
+      "mentions": 1
+    },
+    {
+      "name": "UK",
+      "type": "country",
+      "mentions": 1
+    },
+    {
+      "name": "France",
+      "type": "country",
+      "mentions": 1
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "c3",
+      "predicate": "drives revenue growth in",
+      "object": "c1",
+      "confidence": 0.9
+    },
+    {
+      "subject": "c11",
+      "predicate": "enables improvement in",
+      "object": "c12",
+      "confidence": 0.8
+    },
+    {
+      "subject": "c4",
+      "predicate": "contributes to growth in",
+      "object": "c5",
+      "confidence": 0.8
+    },
+    {
+      "subject": "c28",
+      "predicate": "indicates increasing importance of",
+      "object": "c3",
+      "confidence": 0.8
+    },
+    {
+      "subject": "c14",
+      "predicate": "is based on growth in",
+      "object": "c1",
+      "confidence": 0.8
+    },
+    {
+      "subject": "c8",
+      "predicate": "is part of strategy for",
+      "object": "c10",
+      "confidence": 0.8
+    },
+    {
+      "subject": "c21",
+      "predicate": "indicates commitment to",
+      "object": "c22",
+      "confidence": 0.8
+    },
+    {
+      "subject": "c24",
+      "predicate": "compares to",
+      "object": "c25",
+      "confidence": 0.8
+    },
+    {
+      "subject": "c29",
+      "predicate": "is a leading indicator for",
+      "object": "c14",
+      "confidence": 0.8
+    },
+    {
+      "subject": "c30",
+      "predicate": "indicates increasing customer commitment to",
+      "object": "c3",
+      "confidence": 0.8
+    }
+  ],
+  "reasoning_anchors": [
+    "Investment in AI research and development → Improvement in AI-powered analytics platform capabilities → Increased adoption of AI-powered analytics platform by enterprises → Increased revenue from AI-powered analytics platform",
+    "Strong enterprise adoption of cloud services → Growth in number of enterprise customers → Increase in customers spending more than $1 million annually → Increased cloud revenue",
+    "Past revenue growth and market trends → Analysis of past revenue growth trends → Assessment of market opportunities and competition → Projected future revenue growth",
+    "Operational efficiencies and optimization of delivery models → Improvement in utilization rates → Optimization of delivery models for higher-margin services → Increased operating margins",
+    "Investment in cybersecurity platform development → Launch of new cybersecurity platform → Initial adoption and revenue generation from the platform → Projected cybersecurity revenue growth"
+  ],
+  "source_hash": "sha256:a7769cb2df842d64aec1610acaeef4edf572db71850b2079de9fe12a9f6843f1"
+}

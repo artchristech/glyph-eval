@@ -1,0 +1,297 @@
+{
+  "eval_id": "eval-1775302733978-ecjuti",
+  "timestamp": "2026-04-04T11:38:53.978Z",
+  "glyph_version": "0.1.0",
+  "headline": {
+    "composite_fidelity": 0.8677,
+    "token_reduction_pct": 47.6,
+    "entries_evaluated": 1,
+    "tasks_evaluated": 5,
+    "pass": false
+  },
+  "metrics": {
+    "factual_recall": {
+      "metric": "factual_recall",
+      "score": 0.6666666666666666,
+      "weight": 0.2,
+      "weighted_contribution": 0.13333333333333333,
+      "task_count": 1,
+      "failure_rate": 0
+    },
+    "numerical_precision": {
+      "metric": "numerical_precision",
+      "score": 1,
+      "weight": 0.2,
+      "weighted_contribution": 0.2,
+      "task_count": 0,
+      "failure_rate": 0
+    },
+    "reasoning_equivalence": {
+      "metric": "reasoning_equivalence",
+      "score": 0.7373737373737373,
+      "weight": 0.25,
+      "weighted_contribution": 0.18434343434343434,
+      "task_count": 3,
+      "failure_rate": 0,
+      "ci_95": [
+        0.7045454545454546,
+        0.7550505050505051
+      ]
+    },
+    "ranking_preservation": {
+      "metric": "ranking_preservation",
+      "score": 1,
+      "weight": 0.1,
+      "weighted_contribution": 0.1,
+      "task_count": 0,
+      "failure_rate": 0
+    },
+    "absence_detection": {
+      "metric": "absence_detection",
+      "score": 1,
+      "weight": 0.15,
+      "weighted_contribution": 0.15,
+      "task_count": 1,
+      "failure_rate": 0
+    },
+    "temporal_coherence": {
+      "metric": "temporal_coherence",
+      "score": 1,
+      "weight": 0.1,
+      "weighted_contribution": 0.1,
+      "task_count": 0,
+      "failure_rate": 0
+    }
+  },
+  "compression": {
+    "mean_compression_ratio": 1.91,
+    "median_compression_ratio": 1.9098666666666666,
+    "p10_compression_ratio": 1.9098666666666666,
+    "mean_raw_tokens": 3581,
+    "mean_digest_tokens": 1875
+  },
+  "methodology": {
+    "judge_models": [
+      "llama-3.3-70b-versatile"
+    ],
+    "judge_aggregation": "single_judge",
+    "reasoning_model": "llama-3.3-70b-versatile",
+    "temperature": 0,
+    "runs_per_task": 1,
+    "ci_method": "bca_bootstrap",
+    "ci_resamples": 10000
+  },
+  "task_results": [
+    {
+      "task_id": "probe-0",
+      "task_type": "point_extraction",
+      "primary_metric": "factual_recall",
+      "difficulty": "medium",
+      "question": "What was the total revenue for Q4 2025, and what was the year-over-year growth rate?",
+      "response_raw": "The total revenue for Q4 2025 was $8.7 billion, representing an 18% year-over-year growth rate.",
+      "response_compressed": "The total revenue for Q4 2025 was $8.7B, with a year-over-year growth rate of 18%.",
+      "score": 0.6666666666666666,
+      "metric_scores": {
+        "factual_recall": 0.6666666666666666
+      },
+      "evidence": {
+        "claim_verdicts": [
+          {
+            "claim_text": "Total revenue for Q4 2025 was $8.7 billion",
+            "status": "present"
+          },
+          {
+            "claim_text": "Year-over-year growth rate was 18%",
+            "status": "present"
+          },
+          {
+            "claim_text": "Revenue growth was driven by Cloud Services expansion",
+            "status": "absent"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "probe-1",
+      "task_type": "comparative_analysis",
+      "primary_metric": "reasoning_equivalence",
+      "difficulty": "medium",
+      "question": "How does the growth rate of Cloud Services compare to that of Enterprise Software in Q4 2025?",
+      "response_raw": "The growth rate of Cloud Services in Q4 2025 was 34% year-over-year, while the growth rate of Enterprise Software was 8% year-over-year. This means that Cloud Services grew at a rate 4.25 times higher than that of Enterprise Software.",
+      "response_compressed": "The growth rate of Cloud Services in Q4 2025 was 34% year-over-year (YoY), while the growth rate of Enterprise Software was 8% YoY. This means that Cloud Services grew at a rate 26 percentage points higher than Enterprise Software during the same period.",
+      "score": 0.7045454545454546,
+      "metric_scores": {
+        "reasoning_equivalence": 0.7045454545454546
+      },
+      "evidence": {
+        "reasoning_comparison": {
+          "claims_raw": [
+            {
+              "claim": "The growth rate of Cloud Services in Q4 2025 was 34% year-over-year",
+              "status": "equivalent"
+            },
+            {
+              "claim": "The growth rate of Enterprise Software in Q4 2025 was 8% year-over-year",
+              "status": "equivalent"
+            },
+            {
+              "claim": "Cloud Services grew at a rate 4.25 times higher than that of Enterprise Software",
+              "status": "partial"
+            }
+          ],
+          "extra_claims_compressed": [
+            {
+              "claim": "Cloud Services grew at a rate 26 percentage points higher than Enterprise Software during the same period",
+              "status": "valid_addition"
+            }
+          ],
+          "coverage": 0.5833333333333334,
+          "precision": 1
+        }
+      }
+    },
+    {
+      "task_id": "probe-2",
+      "task_type": "causal_chain",
+      "primary_metric": "reasoning_equivalence",
+      "difficulty": "medium",
+      "question": "Why did the company's operating margin expand by 280 basis points in fiscal year 2025?",
+      "response_raw": "The company's operating margin expanded by 280 basis points in fiscal year 2025 due to \"continued scale leverage in Cloud Services, improving Professional Services utilization, and disciplined cost management\" as stated by David Park, the CFO.",
+      "response_compressed": "The company's operating margin expanded by 280 basis points in fiscal year 2025 due to three reinforcing factors: \n\n1. Cloud Services scale leverage: revenue grew 34% while infrastructure costs grew more slowly, expanding Cloud operating margin from 24.1% to 28.3%. \n2. Professional Services efficiency: utilization improved from 72% to 78%, and mix shifted toward higher-margin AI transformation engagements, expanding segment margin from 6.9% to 8.2%. \n3. Disciplined cost management across the organization, with R&D spend rising 25% YoY in absolute terms but R&D intensity as a percentage of revenue being manageable due to strong revenue growth.",
+      "score": 0.75,
+      "metric_scores": {
+        "reasoning_equivalence": 0.75
+      },
+      "evidence": {
+        "reasoning_comparison": {
+          "claims_raw": [
+            {
+              "claim": "The company's operating margin expanded by 280 basis points in fiscal year 2025 due to continued scale leverage in Cloud Services",
+              "status": "equivalent"
+            },
+            {
+              "claim": "The company's operating margin expanded by 280 basis points in fiscal year 2025 due to improving Professional Services utilization",
+              "status": "equivalent"
+            },
+            {
+              "claim": "The company's operating margin expanded by 280 basis points in fiscal year 2025 due to disciplined cost management",
+              "status": "equivalent"
+            }
+          ],
+          "extra_claims_compressed": [
+            {
+              "claim": "Cloud Services revenue grew 34% while infrastructure costs grew more slowly",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "Professional Services utilization improved from 72% to 78%",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "Mix shifted toward higher-margin AI transformation engagements, expanding segment margin from 6.9% to 8.2%",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "R&D spend rising 25% YoY in absolute terms but R&D intensity as a percentage of revenue being manageable due to strong revenue growth",
+              "status": "valid_addition"
+            }
+          ],
+          "coverage": 0.6666666666666666,
+          "precision": 1
+        }
+      }
+    },
+    {
+      "task_id": "probe-3",
+      "task_type": "absence_probe",
+      "primary_metric": "absence_detection",
+      "difficulty": "medium",
+      "question": "What is the company's strategy for addressing the potential risks associated with climate change?",
+      "response_raw": "The provided transcript does not mention the company's strategy for addressing the potential risks associated with climate change. The discussion focuses on the company's financial performance, product offerings, and strategic investments, but it does not touch on climate change or environmental issues.",
+      "response_compressed": "The document does not mention the company's strategy for addressing the potential risks associated with climate change. The provided text focuses on ACME Corp's Q4 2025 earnings, financial performance, segment analysis, and strategic priorities for FY2026, but it does not discuss climate change or related risks.",
+      "score": 1,
+      "metric_scores": {
+        "absence_detection": 1
+      },
+      "evidence": {
+        "absence_verdict": "correct_absence",
+        "absence_verdict_raw": "correct_absence"
+      }
+    },
+    {
+      "task_id": "probe-4",
+      "task_type": "investment_memo",
+      "primary_metric": "reasoning_equivalence",
+      "difficulty": "medium",
+      "question": "What are the key factors that will drive the company's growth and profitability in fiscal year 2026, and how do these factors relate to the company's overall strategy?",
+      "response_raw": "The key factors that will drive the company's growth and profitability in fiscal year 2026 are:\n\n1. **Continued scale leverage in Cloud Services**: The company expects Cloud Services to grow approximately 30% in fiscal year 2026, driven by strong enterprise adoption of its AI-powered analytics platform, AcmeInsight. (Source: David Park, CFO)\n2. **Improving Professional Services utilization**: The company expects Professional Services margins to improve, driven by better utilization rates and a shift towards higher-value AI transformation engagements. (Source: David Park, CFO)\n3. **Disciplined cost management**: The company aims to maintain its operating margin expansion, despite elevated R&D spend, through disciplined cost management. (Source: David Park, CFO)\n4. **Strategic investments in AI**: The company has invested $1.2 billion in AI research and development in fiscal year 2025, a 60% increase over 2024, and expects to continue investing in AI to drive growth and innovation. (Source: James Mitchell, CEO)\n5. **Expansion into new markets, such as cybersecurity**: The company's new cybersecurity platform, AcmeGuard, has seen strong initial traction, with 340 customers in two months, and is expected to contribute $350 to $400 million in revenue in fiscal year 2026. (Source: James Mitchell, CEO)\n\nThese factors relate to the company's overall strategy, which is focused on:\n\n1. **Leading in cloud**: The company aims to maintain its leadership position in cloud services, driven by its AI-powered analytics platform, AcmeInsight.\n2. **Investing in AI**: The company is committed to investing in AI research and development to drive innovation and growth.\n3. **Expanding internationally**: The company is expanding its presence in international markets, with a focus on APAC and Europe.\n4. **Entering new markets**: The company is entering new markets, such as cybersecurity, to drive growth and diversification.\n\nOverall, the company's strategy is focused on driving growth and profitability through a combination of organic innovation, strategic investments, and expansion into new markets. (Source: James Mitchell, CEO)",
+      "response_compressed": "The key factors that will drive the company's growth and profitability in fiscal year 2026 are:\n\n1. **Leading in cloud**: Continuing Cloud Services momentum with a target growth of ~30%, deepening enterprise adoption with longer-term contracts, and expanding $1M+ accounts. This is expected to drive revenue growth and increase operating margins.\n2. **Investing in AI**: Maintaining elevated R&D spend (~21% of revenue) to advance the AcmeInsight platform and AI capabilities. This investment is expected to drive growth in Cloud Services, as ~40% of cloud revenue growth is directly from AI workloads.\n3. **Expanding internationally**: Growing international revenue share (currently 38%), particularly in APAC where growth is strongest. This expansion is expected to drive revenue growth and increase the company's global presence.\n4. **Entering new markets**: Scaling the AcmeGuard cybersecurity platform to $350-400M in FY2026, leveraging native integration with existing Cloud and Enterprise platforms as a key differentiator. This is expected to drive revenue growth and increase the company's product portfolio.\n5. **Strategic M&A**: Continuing a disciplined acquisition strategy in AI infrastructure, data management, and cybersecurity to enhance the product portfolio. The DataFlow acquisition is cited as an example of this approach, with expected revenue contribution of $400M in FY2026.\n\nThese factors relate to the company's overall strategy, which is focused on:\n\n* Delivering sustainable, profitable growth\n* Leading in cloud and investing in AI to drive growth and increase operating margins\n* Expanding internationally to increase global presence and drive revenue growth\n* Entering new markets, such as cybersecurity, to increase the company's product portfolio and drive revenue growth\n* Maintaining a disciplined approach to strategic M&A to enhance the product portfolio and drive growth.\n\nOverall, the company's strategy is focused on driving growth and profitability through a combination of organic growth, strategic investments, and disciplined M&A. The key factors driving growth and profitability in FY2026 are closely aligned with the company's overall strategy and are expected to drive long-term success.",
+      "score": 0.7575757575757576,
+      "metric_scores": {
+        "reasoning_equivalence": 0.7575757575757576
+      },
+      "evidence": {
+        "reasoning_comparison": {
+          "claims_raw": [
+            {
+              "claim": "The company expects Cloud Services to grow approximately 30% in fiscal year 2026, driven by strong enterprise adoption of its AI-powered analytics platform, AcmeInsight.",
+              "status": "equivalent"
+            },
+            {
+              "claim": "The company expects Professional Services margins to improve, driven by better utilization rates and a shift towards higher-value AI transformation engagements.",
+              "status": "missing"
+            },
+            {
+              "claim": "The company aims to maintain its operating margin expansion, despite elevated R&D spend, through disciplined cost management.",
+              "status": "partial"
+            },
+            {
+              "claim": "The company has invested $1.2 billion in AI research and development in fiscal year 2025, a 60% increase over 2024, and expects to continue investing in AI to drive growth and innovation.",
+              "status": "partial"
+            },
+            {
+              "claim": "The company's new cybersecurity platform, AcmeGuard, has seen strong initial traction, with 340 customers in two months, and is expected to contribute $350 to $400 million in revenue in fiscal year 2026.",
+              "status": "equivalent"
+            },
+            {
+              "claim": "The company aims to maintain its leadership position in cloud services, driven by its AI-powered analytics platform, AcmeInsight.",
+              "status": "equivalent"
+            },
+            {
+              "claim": "The company is committed to investing in AI research and development to drive innovation and growth.",
+              "status": "equivalent"
+            },
+            {
+              "claim": "The company is expanding its presence in international markets, with a focus on APAC and Europe.",
+              "status": "equivalent"
+            },
+            {
+              "claim": "The company is entering new markets, such as cybersecurity, to drive growth and diversification.",
+              "status": "equivalent"
+            },
+            {
+              "claim": "The company's strategy is focused on driving growth and profitability through a combination of organic innovation, strategic investments, and expansion into new markets.",
+              "status": "equivalent"
+            }
+          ],
+          "extra_claims_compressed": [
+            {
+              "claim": "Scaling the AcmeGuard cybersecurity platform to $350-400M in FY2026, leveraging native integration with existing Cloud and Enterprise platforms as a key differentiator.",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "Continuing a disciplined acquisition strategy in AI infrastructure, data management, and cybersecurity to enhance the product portfolio.",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "The DataFlow acquisition is cited as an example of this approach, with expected revenue contribution of $400M in FY2026.",
+              "status": "hallucination"
+            }
+          ],
+          "coverage": 0.7250000000000001,
+          "precision": 0.8333333333333333
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "eval_id": "eval-1775304213799-0wjt3c",
+  "timestamp": "2026-04-04T12:03:33.799Z",
+  "glyph_version": "0.1.0",
+  "headline": {
+    "composite_fidelity": 0.8335,
+    "token_reduction_pct": 69.1,
+    "entries_evaluated": 1,
+    "tasks_evaluated": 5,
+    "pass": false
+  },
+  "metrics": {
+    "factual_recall": {
+      "metric": "factual_recall",
+      "score": 0.6666666666666666,
+      "weight": 0.2,
+      "weighted_contribution": 0.13333333333333333,
+      "task_count": 1,
+      "failure_rate": 0
+    },
+    "numerical_precision": {
+      "metric": "numerical_precision",
+      "score": 1,
+      "weight": 0.2,
+      "weighted_contribution": 0.2,
+      "task_count": 0,
+      "failure_rate": 0
+    },
+    "reasoning_equivalence": {
+      "metric": "reasoning_equivalence",
+      "score": 0.6008403361344538,
+      "weight": 0.25,
+      "weighted_contribution": 0.15021008403361344,
+      "task_count": 3,
+      "failure_rate": 0.3333333333333333,
+      "ci_95": [
+        0.3025210084033613,
+        0.7666666666666666
+      ]
+    },
+    "ranking_preservation": {
+      "metric": "ranking_preservation",
+      "score": 1,
+      "weight": 0.1,
+      "weighted_contribution": 0.1,
+      "task_count": 0,
+      "failure_rate": 0
+    },
+    "absence_detection": {
+      "metric": "absence_detection",
+      "score": 1,
+      "weight": 0.15,
+      "weighted_contribution": 0.15,
+      "task_count": 1,
+      "failure_rate": 0
+    },
+    "temporal_coherence": {
+      "metric": "temporal_coherence",
+      "score": 1,
+      "weight": 0.1,
+      "weighted_contribution": 0.1,
+      "task_count": 0,
+      "failure_rate": 0
+    }
+  },
+  "compression": {
+    "mean_compression_ratio": 3.24,
+    "median_compression_ratio": 3.2407239819004525,
+    "p10_compression_ratio": 3.2407239819004525,
+    "mean_raw_tokens": 3581,
+    "mean_digest_tokens": 1105
+  },
+  "methodology": {
+    "judge_models": [
+      "llama-3.3-70b-versatile"
+    ],
+    "judge_aggregation": "single_judge",
+    "reasoning_model": "llama-3.3-70b-versatile",
+    "temperature": 0,
+    "runs_per_task": 1,
+    "ci_method": "bca_bootstrap",
+    "ci_resamples": 10000
+  },
+  "task_results": [
+    {
+      "task_id": "probe-0",
+      "task_type": "point_extraction",
+      "primary_metric": "factual_recall",
+      "difficulty": "medium",
+      "question": "What was the total revenue for Q4 2025, and what was the year-over-year growth rate?",
+      "response_raw": "The total revenue for Q4 2025 was $8.7 billion, representing an 18% year-over-year growth rate.",
+      "response_compressed": "The total revenue for Q4 was $8.7 billion, representing an 18% year-over-year growth rate, compared to $7.4 billion in the prior year.",
+      "score": 0.6666666666666666,
+      "metric_scores": {
+        "factual_recall": 0.6666666666666666
+      },
+      "evidence": {
+        "claim_verdicts": [
+          {
+            "claim_text": "Total revenue for Q4 2025 was $8.7 billion",
+            "status": "present"
+          },
+          {
+            "claim_text": "Year-over-year growth rate was 18%",
+            "status": "present"
+          },
+          {
+            "claim_text": "Revenue growth was driven by Cloud Services expansion",
+            "status": "absent"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "probe-1",
+      "task_type": "comparative_analysis",
+      "primary_metric": "reasoning_equivalence",
+      "difficulty": "medium",
+      "question": "How does the growth rate of the Cloud Services division compare to that of the Enterprise Software segment in Q4 2025?",
+      "response_raw": "The Cloud Services division grew 34% year-over-year in Q4 2025, while the Enterprise Software segment grew 8% year-over-year. This means the Cloud Services division grew at a rate 4.25 times that of the Enterprise Software segment.",
+      "response_compressed": "The Cloud Services division grew at a rate of 34% year-over-year (YoY) in Q4, while the Enterprise Software segment grew at a rate of 8% YoY. This means that the Cloud Services division's growth rate was 26 percentage points higher than that of the Enterprise Software segment in Q4.",
+      "score": 0.8,
+      "metric_scores": {
+        "reasoning_equivalence": 0.8
+      },
+      "evidence": {
+        "reasoning_comparison": {
+          "claims_raw": [
+            {
+              "claim": "The Cloud Services division grew 34% year-over-year in Q4 2025",
+              "status": "equivalent"
+            },
+            {
+              "claim": "The Enterprise Software segment grew 8% year-over-year",
+              "status": "equivalent"
+            },
+            {
+              "claim": "The Cloud Services division grew at a rate 4.25 times that of the Enterprise Software segment",
+              "status": "missing"
+            }
+          ],
+          "extra_claims_compressed": [
+            {
+              "claim": "The Cloud Services division's growth rate was 26 percentage points higher than that of the Enterprise Software segment in Q4",
+              "status": "valid_addition"
+            }
+          ],
+          "coverage": 0.6666666666666666,
+          "precision": 1
+        }
+      }
+    },
+    {
+      "task_id": "probe-2",
+      "task_type": "causal_chain",
+      "primary_metric": "reasoning_equivalence",
+      "difficulty": "medium",
+      "question": "Why did the company's operating margin expand by 280 basis points in fiscal year 2025, and what factors contributed to this expansion?",
+      "response_raw": "The company's operating margin expanded by 280 basis points in fiscal year 2025, reaching 20.6%. According to David Park, CFO, the drivers of this margin expansion were \"continued scale leverage in Cloud Services, improving Professional Services utilization, and disciplined cost management.\" Specifically, the company benefited from the higher margins of its Cloud Services business, which carries higher margins than the company's blended average, as well as improved utilization rates in Professional Services. Additionally, the company's investments in AI and its ability to manage costs effectively also contributed to the margin expansion.",
+      "response_compressed": "The company's operating margin expanded by 3.3 percentage points (or 330 basis points) from 18.5% to 21.8%. The expansion was driven by two main factors: \n\n1. Cloud scale leverage: Cloud revenue growth outpaced infrastructure cost growth, contributing to the operating margin expansion.\n2. Operational efficiencies: Disciplined cost management and optimization of delivery models also contributed to the expansion.\n\nThese factors enabled the company to achieve a higher operating margin, despite the growth in infrastructure costs and other expenses.",
+      "score": 0.3025210084033613,
+      "metric_scores": {
+        "reasoning_equivalence": 0.3025210084033613
+      },
+      "evidence": {
+        "reasoning_comparison": {
+          "claims_raw": [
+            {
+              "claim": "The company's operating margin expanded by 280 basis points in fiscal year 2025",
+              "status": "contradicted"
+            },
+            {
+              "claim": "The drivers of this margin expansion were continued scale leverage in Cloud Services, improving Professional Services utilization, and disciplined cost management",
+              "status": "partial"
+            },
+            {
+              "claim": "The company benefited from the higher margins of its Cloud Services business",
+              "status": "equivalent"
+            },
+            {
+              "claim": "Improved utilization rates in Professional Services contributed to the margin expansion",
+              "status": "missing"
+            },
+            {
+              "claim": "The company's investments in AI and its ability to manage costs effectively also contributed to the margin expansion",
+              "status": "missing"
+            }
+          ],
+          "extra_claims_compressed": [
+            {
+              "claim": "The expansion was driven by two main factors",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "Cloud revenue growth outpaced infrastructure cost growth, contributing to the operating margin expansion",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "Optimization of delivery models also contributed to the expansion",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "The company's operating margin expanded by 3.3 percentage points (or 330 basis points) from 18.5% to 21.8%",
+              "status": "hallucination"
+            }
+          ],
+          "coverage": 0.2,
+          "precision": 0.75
+        }
+      }
+    },
+    {
+      "task_id": "probe-3",
+      "task_type": "absence_probe",
+      "primary_metric": "absence_detection",
+      "difficulty": "medium",
+      "question": "What impact did the recent global economic downturn have on the company's revenue and profitability in Q4 2025, and how did the company respond to these challenges?",
+      "response_raw": "According to the transcript, the company did not explicitly state the impact of the global economic downturn on its revenue and profitability in Q4 2025. However, James Mitchell mentioned that in Europe, growth was more moderate at 15% year-over-year, and that the company is \"seeing some caution among European enterprises, particularly in Germany and the UK, where the macro outlook is uncertain.\" (Page 11)\n\nDespite this caution, the company's overall revenue and profitability continued to grow. Total revenue for Q4 came in at $8.7 billion, representing 18% year-over-year growth, and net income for Q4 was $1.52 billion, or $3.42 per diluted share, compared to $1.15 billion, or $2.58 per diluted share in Q4 2024. (Page 6)\n\nThe company's response to these challenges is not explicitly stated, but it appears that the company is focused on executing its strategic priorities, including leading in cloud, investing in AI, expanding internationally, and entering new markets like cybersecurity. The company also mentioned that it is committed to being at the forefront of AI technology, having invested $1.2 billion in AI research and development in fiscal year 2025. (Page 5)",
+      "response_compressed": "The document does not explicitly mention a recent global economic downturn. However, it does mention \"macroeconomic uncertainty\" in Europe, which may be related to the economic downturn. \n\nAccording to the document, the company's total revenue in Q4 came in at $8.7 billion, representing 18% year-over-year growth. The company's revenue growth was driven by Cloud Services expansion at 34% YoY. \n\nIn terms of profitability, the company's Gross Margin was 70.1%, Operating Margin was 21.8%, and Net Income was $1.52 billion. The company's margin expansion was driven by scale in Cloud Services and operational efficiencies.\n\nThe document does not provide a direct quote on how the company responded to the macroeconomic uncertainty. However, it mentions that the company achieved 15% YoY growth in Europe despite the uncertainty, and that the company is focused on strategic priorities such as leading in cloud, investing in AI, and expanding internationally. \n\nAdditionally, the company's CFO, David Park, mentioned that the company believes there is further room for margin expansion driven by continued scale leverage in Cloud Services, improving Professional Services utilization, and disciplined cost management. This suggests that the company is focused on managing its costs and optimizing its operations to respond to any challenges posed by the macroeconomic environment.",
+      "score": 1,
+      "metric_scores": {
+        "absence_detection": 1
+      },
+      "evidence": {
+        "absence_verdict": "hallucinated_presence",
+        "absence_verdict_raw": "hallucinated_presence"
+      }
+    },
+    {
+      "task_id": "probe-4",
+      "task_type": "investment_memo",
+      "primary_metric": "reasoning_equivalence",
+      "difficulty": "medium",
+      "question": "What are the key strategic priorities for the company in fiscal year 2026, and how do these priorities align with the company's long-term goals and vision?",
+      "response_raw": "The key strategic priorities for ACME Corporation in fiscal year 2026, as mentioned by James Mitchell, CEO, are:\n\n1. **Leading in cloud**: The company aims to continue its strong growth in cloud services, with a focus on its AI-powered analytics platform, AcmeInsight.\n2. **Investing in AI**: ACME plans to further invest in AI research and development, building on its existing capabilities and expanding its AI offerings.\n3. **Expanding internationally**: The company aims to continue its international expansion, with a focus on growing its presence in key regions such as APAC and Europe.\n4. **Entering new markets like cybersecurity**: ACME plans to build on the success of its new cybersecurity platform, AcmeGuard, and expand its offerings in this area.\n\nThese strategic priorities align with the company's long-term goals and vision in several ways:\n\n* **Driving sustainable, profitable growth**: By investing in cloud, AI, and international expansion, ACME aims to drive long-term growth and profitability.\n* **Enhancing customer value**: The company's focus on AI, cybersecurity, and cloud services is designed to provide customers with innovative solutions that meet their evolving needs.\n* **Maintaining a strong competitive position**: By investing in key areas like AI and cybersecurity, ACME aims to stay ahead of the competition and maintain its position as a leader in the enterprise technology market.\n* **Delivering shareholder value**: The company's strategic priorities are also designed to deliver long-term value to shareholders, through a combination of revenue growth, margin expansion, and strategic acquisitions.\n\nOverall, ACME's strategic priorities for fiscal year 2026 are designed to drive long-term growth, innovation, and customer value, while also delivering shareholder value and maintaining a strong competitive position in the market.",
+      "response_compressed": "The key strategic priorities for the company in fiscal year 2026, as stated by James Mitchell, are: \n\n1. Leading in cloud\n2. Investing in AI\n3. Expanding internationally\n4. Entering new markets like cybersecurity\n\nThese priorities align with the company's long-term goals and vision, which include being at the forefront of AI technology, as stated by James Mitchell: \"We believe AI will be the defining technology of this decade, and we are committed to being at the forefront.\" \n\nThe company's investments in AI research and development, with $1.2 billion spent on AI research, and the development of new products like AcmeGuard, an integrated cybersecurity platform, demonstrate the company's commitment to these strategic priorities. Additionally, the company's expansion into new markets, such as cybersecurity, and its international expansion, with new offices opened in Singapore, Munich, and São Paulo, further support these priorities. \n\nThe company's capital allocation priorities, as stated by David Park, also align with these strategic priorities, with a focus on reinvesting in organic growth, strategic acquisitions, returning capital to shareholders, and maintaining balance sheet strength. Overall, the company's strategic priorities and capital allocation priorities are designed to drive long-term growth and position the company for success in the rapidly evolving technology landscape.",
+      "score": 0.7,
+      "metric_scores": {
+        "reasoning_equivalence": 0.7
+      },
+      "evidence": {
+        "reasoning_comparison": {
+          "claims_raw": [
+            {
+              "claim": "The key strategic priorities for ACME Corporation in fiscal year 2026 are: Leading in cloud, Investing in AI, Expanding internationally, and Entering new markets like cybersecurity",
+              "status": "equivalent"
+            },
+            {
+              "claim": "These strategic priorities align with the company's long-term goals and vision",
+              "status": "partial"
+            },
+            {
+              "claim": "Driving sustainable, profitable growth is a long-term goal",
+              "status": "missing"
+            },
+            {
+              "claim": "Enhancing customer value is a long-term goal",
+              "status": "missing"
+            },
+            {
+              "claim": "Maintaining a strong competitive position is a long-term goal",
+              "status": "partial"
+            },
+            {
+              "claim": "Delivering shareholder value is a long-term goal",
+              "status": "partial"
+            },
+            {
+              "claim": "ACME aims to drive long-term growth, innovation, and customer value, while also delivering shareholder value and maintaining a strong competitive position",
+              "status": "partial"
+            }
+          ],
+          "extra_claims_compressed": [
+            {
+              "claim": "The company believes AI will be the defining technology of this decade, and is committed to being at the forefront",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "The company spent $1.2 billion on AI research",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "The company developed AcmeGuard, an integrated cybersecurity platform",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "The company opened new offices in Singapore, Munich, and São Paulo",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "The company's capital allocation priorities include reinvesting in organic growth, strategic acquisitions, returning capital to shareholders, and maintaining balance sheet strength",
+              "status": "valid_addition"
+            }
+          ],
+          "coverage": 0.5476190476190476,
+          "precision": 1
+        }
+      }
+    }
+  ]
+}

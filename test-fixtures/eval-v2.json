@@ -1,0 +1,285 @@
+{
+  "eval_id": "eval-1775302451643-17o6oe",
+  "timestamp": "2026-04-04T11:34:11.643Z",
+  "glyph_version": "0.1.0",
+  "headline": {
+    "composite_fidelity": 0.9089,
+    "token_reduction_pct": 63.4,
+    "entries_evaluated": 1,
+    "tasks_evaluated": 5,
+    "pass": true
+  },
+  "metrics": {
+    "factual_recall": {
+      "metric": "factual_recall",
+      "score": 0.6666666666666666,
+      "weight": 0.2,
+      "weighted_contribution": 0.13333333333333333,
+      "task_count": 1,
+      "failure_rate": 0
+    },
+    "numerical_precision": {
+      "metric": "numerical_precision",
+      "score": 1,
+      "weight": 0.2,
+      "weighted_contribution": 0.2,
+      "task_count": 0,
+      "failure_rate": 0
+    },
+    "reasoning_equivalence": {
+      "metric": "reasoning_equivalence",
+      "score": 0.9023752012882448,
+      "weight": 0.25,
+      "weighted_contribution": 0.2255938003220612,
+      "task_count": 3,
+      "failure_rate": 0,
+      "ci_95": [
+        0.8043478260869565,
+        0.9675925925925926
+      ]
+    },
+    "ranking_preservation": {
+      "metric": "ranking_preservation",
+      "score": 1,
+      "weight": 0.1,
+      "weighted_contribution": 0.1,
+      "task_count": 0,
+      "failure_rate": 0
+    },
+    "absence_detection": {
+      "metric": "absence_detection",
+      "score": 1,
+      "weight": 0.15,
+      "weighted_contribution": 0.15,
+      "task_count": 1,
+      "failure_rate": 0
+    },
+    "temporal_coherence": {
+      "metric": "temporal_coherence",
+      "score": 1,
+      "weight": 0.1,
+      "weighted_contribution": 0.1,
+      "task_count": 0,
+      "failure_rate": 0
+    }
+  },
+  "compression": {
+    "mean_compression_ratio": 2.73,
+    "median_compression_ratio": 2.7315026697177727,
+    "p10_compression_ratio": 2.7315026697177727,
+    "mean_raw_tokens": 3581,
+    "mean_digest_tokens": 1311
+  },
+  "methodology": {
+    "judge_models": [
+      "llama-3.3-70b-versatile"
+    ],
+    "judge_aggregation": "single_judge",
+    "reasoning_model": "llama-3.3-70b-versatile",
+    "temperature": 0,
+    "runs_per_task": 1,
+    "ci_method": "bca_bootstrap",
+    "ci_resamples": 10000
+  },
+  "task_results": [
+    {
+      "task_id": "probe-0",
+      "task_type": "point_extraction",
+      "primary_metric": "factual_recall",
+      "difficulty": "medium",
+      "question": "What was the total revenue for Q4 2025, and what was the year-over-year growth rate?",
+      "response_raw": "The total revenue for Q4 2025 was $8.7 billion, representing an 18% year-over-year growth rate.",
+      "response_compressed": "The total revenue for Q4 2025 was $8.7B, with a year-over-year growth rate of 18%.",
+      "score": 0.6666666666666666,
+      "metric_scores": {
+        "factual_recall": 0.6666666666666666
+      },
+      "evidence": {
+        "claim_verdicts": [
+          {
+            "claim_text": "Total revenue for Q4 2025 was $8.7 billion",
+            "status": "present"
+          },
+          {
+            "claim_text": "Year-over-year growth rate was 18%",
+            "status": "present"
+          },
+          {
+            "claim_text": "Revenue growth indicates strong performance",
+            "status": "absent"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "probe-1",
+      "task_type": "comparative_analysis",
+      "primary_metric": "reasoning_equivalence",
+      "difficulty": "medium",
+      "question": "How does the growth rate of Cloud Services compare to that of Enterprise Software in Q4 2025?",
+      "response_raw": "The growth rate of Cloud Services in Q4 2025 was 34% year-over-year, while the growth rate of Enterprise Software was 8% year-over-year. This means that Cloud Services grew at a rate 4.25 times higher than that of Enterprise Software.",
+      "response_compressed": "The growth rate of Cloud Services in Q4 2025 is 34% year-over-year (YoY), whereas the growth rate of Enterprise Software is 8% YoY. This means that Cloud Services grew at a rate 4.25 times that of Enterprise Software in Q4 2025.",
+      "score": 1,
+      "metric_scores": {
+        "reasoning_equivalence": 1
+      },
+      "evidence": {
+        "reasoning_comparison": {
+          "claims_raw": [
+            {
+              "claim": "The growth rate of Cloud Services in Q4 2025 was 34% year-over-year",
+              "status": "equivalent"
+            },
+            {
+              "claim": "The growth rate of Enterprise Software was 8% year-over-year",
+              "status": "equivalent"
+            },
+            {
+              "claim": "Cloud Services grew at a rate 4.25 times higher than that of Enterprise Software",
+              "status": "equivalent"
+            }
+          ],
+          "extra_claims_compressed": [
+            {
+              "claim": "The growth rate of Cloud Services in Q4 2025 is 34% year-over-year (YoY)",
+              "status": "valid_addition"
+            }
+          ],
+          "coverage": 1,
+          "precision": 1
+        }
+      }
+    },
+    {
+      "task_id": "probe-2",
+      "task_type": "causal_chain",
+      "primary_metric": "reasoning_equivalence",
+      "difficulty": "medium",
+      "question": "Why did ACME Corporation's operating margin expand by 280 basis points in fiscal year 2025?",
+      "response_raw": "ACME Corporation's operating margin expanded by 280 basis points in fiscal year 2025 due to \"continued scale leverage in Cloud Services, improving Professional Services utilization, and disciplined cost management\" as stated by David Park, the Chief Financial Officer.",
+      "response_compressed": "The operating margin expansion of 280 basis points in fiscal year 2025 was driven by three factors: \n\n1. Continued scale leverage in Cloud Services, where revenue grew 34% while infrastructure costs grew more slowly.\n2. Improved Professional Services utilization, which increased from 72% to 78%, reducing cost-per-engagement.\n3. Disciplined cost management across the organization. \n\nThese factors contributed to the expansion of the operating margin from 18.5% to 21.8% in Q4, and from a lower percentage to 20.6% for the full fiscal year 2025.",
+      "score": 0.8043478260869565,
+      "metric_scores": {
+        "reasoning_equivalence": 0.8043478260869565
+      },
+      "evidence": {
+        "reasoning_comparison": {
+          "claims_raw": [
+            {
+              "claim": "ACME Corporation's operating margin expanded by 280 basis points in fiscal year 2025 due to continued scale leverage in Cloud Services, improving Professional Services utilization, and disciplined cost management",
+              "status": "equivalent"
+            }
+          ],
+          "extra_claims_compressed": [
+            {
+              "claim": "revenue grew 34% while infrastructure costs grew more slowly in Cloud Services",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "Professional Services utilization increased from 72% to 78%",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "the expansion of the operating margin from 18.5% to 21.8% in Q4, and from a lower percentage to 20.6% for the full fiscal year 2025",
+              "status": "valid_addition"
+            }
+          ],
+          "coverage": 0.71875,
+          "precision": 1
+        }
+      }
+    },
+    {
+      "task_id": "probe-3",
+      "task_type": "absence_probe",
+      "primary_metric": "absence_detection",
+      "difficulty": "medium",
+      "question": "What impact did the recent global pandemic have on ACME Corporation's revenue in Q4 2025?",
+      "response_raw": "The transcript does not mention the impact of the recent global pandemic on ACME Corporation's revenue in Q4 2025. In fact, the pandemic is not mentioned at all in the transcript. The discussion focuses on the company's financial performance, strategic investments, and growth drivers, without referencing any external factors such as a pandemic.",
+      "response_compressed": "There is no mention of the impact of a recent global pandemic on ACME Corporation's revenue in Q4 2025 in the provided document. The document only discusses the company's financial performance, segment performance, and guidance for FY2026, without referencing the pandemic.",
+      "score": 1,
+      "metric_scores": {
+        "absence_detection": 1
+      },
+      "evidence": {
+        "absence_verdict": "correct_absence",
+        "absence_verdict_raw": "correct_absence"
+      }
+    },
+    {
+      "task_id": "probe-4",
+      "task_type": "investment_memo",
+      "primary_metric": "reasoning_equivalence",
+      "difficulty": "medium",
+      "question": "Considering ACME Corporation's strategic investments and growth prospects, what are the key areas of focus for the company in fiscal year 2026, and how might these initiatives impact long-term sustainability and profitability?",
+      "response_raw": "Based on the earnings call transcript, ACME Corporation's key areas of focus for fiscal year 2026 include:\n\n1. **Leading in Cloud**: The company aims to continue its strong growth in Cloud Services, with a target of approximately 30% growth in fiscal year 2026. This will be driven by the adoption of its AI-powered analytics platform, AcmeInsight, and the integration of DataFlow Systems' real-time data processing technology.\n2. **Investing in AI**: ACME has invested $1.2 billion in AI research and development in fiscal year 2025, a 60% increase over 2024. The company believes AI will be the defining technology of the decade and is committed to being at the forefront. This investment is expected to drive growth and innovation in its Cloud Services and other business segments.\n3. **Expanding Internationally**: ACME is focused on expanding its international presence, with a target of growing its international revenue to 40% of total revenue. The company has opened new offices in Singapore, Munich, and São Paulo and is seeing strong growth in regions such as APAC, which grew 28% year-over-year.\n4. **Entering New Markets**: The company has launched AcmeGuard, a new cybersecurity platform, which has seen strong initial adoption with 340 customers in two months. ACME is targeting $350 to $400 million in AcmeGuard revenue in fiscal year 2026.\n5. **Disciplined Cost Management**: ACME is committed to maintaining a disciplined approach to cost management, with a focus on optimizing its delivery model and growing its higher-margin services practices.\n\nThese initiatives are expected to drive long-term sustainability and profitability for ACME Corporation. The company's investments in AI, cloud, and cybersecurity are expected to position it for growth and innovation in the rapidly evolving enterprise technology landscape. Additionally, its focus on international expansion and disciplined cost management is expected to drive efficiency and profitability.\n\nSpecifically, the company's guidance for fiscal year 2026 includes:\n\n* Revenue growth of 17% to 20%\n* Operating margin expansion of 40 to 140 basis points\n* Cloud Services growth of approximately 30%\n* Enterprise Software growth of 10% to 12%\n* Professional Services growth of 15%\n* Capital expenditure of $3.2 to $3.5 billion\n* Effective tax rate of approximately 19%\n\nOverall, ACME Corporation's strategic focus on cloud, AI, international expansion, and disciplined cost management is expected to drive long-term sustainability and profitability, positioning the company for success in the rapidly evolving enterprise technology landscape.",
+      "response_compressed": "Based on the provided document, ACME Corporation's key areas of focus for fiscal year 2026 include:\n\n1. **Cloud Services growth**: The company expects Cloud Services to grow by approximately 30% in FY2026, driven by continued scale leverage and higher margins. This growth is expected to contribute to the company's overall revenue growth of 17-20%.\n2. **AI R&D investment**: ACME Corporation has invested $1.2B in AI R&D in FY2025, a 60% year-over-year increase. The company plans to continue investing in AI, with a focus on AcmeInsight analytics, ML training infrastructure, and AI model hosting.\n3. **AcmeGuard cybersecurity platform**: Launched in November 2025, the AcmeGuard platform has shown early traction, with 340 customers in two months. The company targets $350-400M in revenue from this platform in FY2026, with potential upside.\n4. **International expansion**: ACME Corporation plans to continue expanding its international presence, with a focus on APAC, particularly Japan, Australia, and Southeast Asia. The company has opened new offices in Singapore, Munich, and São Paulo.\n5. **DataFlow Systems integration**: The company acquired DataFlow Systems for $2.3B in October 2025 and is integrating its real-time data processing technology into AcmeInsight. This acquisition is expected to contribute $400M in revenue in FY2026 and be EPS accretive by Q3 2026.\n\nThese initiatives are expected to impact long-term sustainability and profitability in several ways:\n\n1. **Revenue growth**: The company's focus on Cloud Services, AI, and international expansion is expected to drive revenue growth of 17-20% in FY2026.\n2. **Margin expansion**: The company's operating margin is expected to expand by 40-140 basis points in FY2026, driven by continued scale leverage in Cloud Services, improved Professional Services utilization, and disciplined cost management.\n3. **Increased competitiveness**: The company's investments in AI, cybersecurity, and data management are expected to enhance its competitive position and provide a foundation for long-term growth.\n4. **Improved profitability**: The company's focus on higher-margin businesses, such as Cloud Services and AcmeGuard, is expected to contribute to improved profitability and sustainability.\n\nOverall, ACME Corporation's strategic investments and growth prospects are expected to drive long-term sustainability and profitability, with a focus on cloud-based services, AI, and international expansion.",
+      "score": 0.9027777777777778,
+      "metric_scores": {
+        "reasoning_equivalence": 0.9027777777777778
+      },
+      "evidence": {
+        "reasoning_comparison": {
+          "claims_raw": [
+            {
+              "claim": "ACME Corporation's key areas of focus for fiscal year 2026 include Leading in Cloud, Investing in AI, Expanding Internationally, Entering New Markets, and Disciplined Cost Management",
+              "status": "partial"
+            },
+            {
+              "claim": "The company aims to continue its strong growth in Cloud Services, with a target of approximately 30% growth in fiscal year 2026",
+              "status": "equivalent"
+            },
+            {
+              "claim": "ACME has invested $1.2 billion in AI research and development in fiscal year 2025, a 60% increase over 2024",
+              "status": "equivalent"
+            },
+            {
+              "claim": "The company is focused on expanding its international presence, with a target of growing its international revenue to 40% of total revenue",
+              "status": "partial"
+            },
+            {
+              "claim": "The company has launched AcmeGuard, a new cybersecurity platform, which has seen strong initial adoption with 340 customers in two months",
+              "status": "equivalent"
+            },
+            {
+              "claim": "ACME is committed to maintaining a disciplined approach to cost management, with a focus on optimizing its delivery model and growing its higher-margin services practices",
+              "status": "partial"
+            },
+            {
+              "claim": "The company's investments in AI, cloud, and cybersecurity are expected to position it for growth and innovation in the rapidly evolving enterprise technology landscape",
+              "status": "equivalent"
+            },
+            {
+              "claim": "The company's guidance for fiscal year 2026 includes revenue growth of 17% to 20%, operating margin expansion of 40 to 140 basis points, and Cloud Services growth of approximately 30%",
+              "status": "equivalent"
+            },
+            {
+              "claim": "The company's focus on international expansion and disciplined cost management is expected to drive efficiency and profitability",
+              "status": "partial"
+            },
+            {
+              "claim": "The company's strategic focus on cloud, AI, international expansion, and disciplined cost management is expected to drive long-term sustainability and profitability",
+              "status": "equivalent"
+            }
+          ],
+          "extra_claims_compressed": [
+            {
+              "claim": "The company acquired DataFlow Systems for $2.3B in October 2025 and is integrating its real-time data processing technology into AcmeInsight",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "The acquisition of DataFlow Systems is expected to contribute $400M in revenue in FY2026 and be EPS accretive by Q3 2026",
+              "status": "valid_addition"
+            },
+            {
+              "claim": "The company plans to continue investing in AI, with a focus on AcmeInsight analytics, ML training infrastructure, and AI model hosting",
+              "status": "valid_addition"
+            }
+          ],
+          "coverage": 0.823076923076923,
+          "precision": 1
+        }
+      }
+    }
+  ]
+}

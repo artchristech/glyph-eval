@@ -1,0 +1,44 @@
+ACME Corp Q4 2025 Earnings Digest
+
+HEADLINE: Record Q4 with $8.7B revenue (+18% YoY), FY2025 $31.2B (+22%). Fifth consecutive year of double-digit growth. Cloud Services drove performance. FY2026 guidance: $36.5-37.5B (17-20% growth).
+
+KEY FINANCIALS:
+- Q4 Revenue: $8.7B (beat guidance of $8.3-8.5B)
+- Gross Margin: 70.1% (up from 67.8% Q4 2024)
+- Operating Margin: 21.8% (up from 18.5% Q4 2024)
+- FY2025 Operating Margin: 20.6% (+280bps YoY)
+- Net Income: $1.52B ($3.42/share vs $2.58/share Q4 2024, +32% EPS growth)
+- Free Cash Flow: $2.3B (26.4% FCF margin)
+- Cash: $12.4B, Debt: $8.6B, Net Cash: $3.8B
+
+SEGMENT PERFORMANCE:
+- Cloud Services: $3.8B (+34% YoY), 28.3% operating margin (up from 24.1%). 2,400 new enterprise customers (45K total). $1M+ accounts: 1,250 (+45% YoY). ~40% of cloud growth from AI workloads.
+- Enterprise Software: $3.1B (+8% YoY), 32.5% operating margin (flat). ARR $11.8B, net retention 118%.
+- Professional Services: $1.8B (+12% YoY), 8.2% operating margin (up from 6.9%). Utilization improved 72% to 78%. Headcount +800.
+
+STRATEGIC:
+- Acquired DataFlow Systems for $2.3B (Oct 2025). ~6x forward revenue. Expected $400M FY2026 revenue, EPS accretive by Q3 2026.
+- Launched AcmeGuard cybersecurity platform (Nov 2025). 340 customers in 2 months vs 200 target. Avg deal ~$130K/year. FY2026 target $350-400M.
+- AI R&D investment: $1.2B in FY2025 (+60% YoY). AcmeInsight processes 2T+ data points/day. 3x inference speed improvement.
+
+INTERNATIONAL: 38% of revenue (up from 33%). APAC +28% (Japan +35%, Australia +24%, SE Asia +31%). Europe +15% (caution in Germany/UK, France +22%). New offices: Singapore, Munich, São Paulo.
+
+GUIDANCE FY2026:
+- Revenue: $36.5-37.5B
+- Cloud growth: ~30%
+- Enterprise Software growth: 10-12%
+- Professional Services growth: 15%
+- Q1 2026: $8.9-9.1B revenue, 70-71% gross margin, 21-22% operating margin
+- CapEx: $3.2-3.5B (data centers + AI infra)
+- Tax rate: ~19%, Diluted shares: ~445M
+- R&D intensity: ~21% of revenue
+- Includes DataFlow, no additional acquisitions assumed
+
+CAPITAL RETURN: $4.2B FY2025 ($800M buyback + $300M dividends in Q4). New $5B buyback over ~18 months.
+
+MANAGEMENT SIGNALS:
+- Cloud pipeline Q1 up 22% YoY, average contract length 2.1→2.6 years
+- No signs of cloud spending slowdown
+- Professional Services margins targeting 10-12% over 2-3 years
+- M&A focus: AI infrastructure, data management, cybersecurity
+- AcmeGuard could see upside to $350-400M target

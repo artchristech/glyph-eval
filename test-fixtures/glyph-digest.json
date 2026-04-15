@@ -1,0 +1,279 @@
+{
+  "glyph_version": "0.1.0",
+  "digest_id": "glyph:earnings:a7769cb2:1775304014993",
+  "domain": "earnings",
+  "entity": "ACME Corporation",
+  "timestamp": "2026-04-04T12:00:14.993Z",
+  "compression": {
+    "original_tokens": 3581,
+    "digest_tokens": 961,
+    "ratio": 3.73
+  },
+  "summary": "**SUMMARY**\n* ACME Corporation reported Q4 revenue of $8.7 billion, representing 18% year-over-year growth, driven by strong enterprise adoption of AI-powered analytics platform AcmeInsight.\n* Total revenue for the full year reached $31.2 billion, up 22% compared to fiscal year 2024, with Cloud Services delivering 34% year-over-year growth to $3.8 billion.\n* The company expects total revenue in the range of $36.5 to $37.5 billion in fiscal 2026, representing 17% to 20% growth.\n\n**KEY FINANCIALS**\n* Total revenue: $8.7 billion (Q4), $31.2 billion (full year), up from $22.6 billion (full year 2024)\n* Gross margin: 70.1% (Q4), up from 67.8% (Q4 2024)\n* Operating margin: 21.8% (Q4), up from 18.5% (Q4 2024)\n* Net income: $1.52 billion (Q4), or $3.42 per diluted share, up from $1.15 billion (Q4 2024), or $2.58 per diluted share\n* Free cash flow: $2.3 billion (Q4), representing a free cash flow margin of 26.4%\n* Return to shareholders: $1.1 billion (Q4), through share repurchases of $800 million and dividends of $300 million\n\n**SEGMENT PERFORMANCE**\n* Cloud Services:\n\t+ Revenue: $3.8 billion (Q4), up 34% year-over-year\n\t+ Operating margin: 28.3% (Q4), up from 24.1% (Q4 2024)\n\t+ Growth driven by strong enterprise adoption of AcmeInsight\n* Enterprise Software:\n\t+ Revenue: $3.1 billion (Q4), up 8% year-over-year\n\t+ Operating margin: 32.5% (Q4), roughly flat year-over-year\n\t+ Growth driven by migration from on-premise deployments to cloud-native solutions\n* Professional Services:\n\t+ Revenue: $1.8 billion (Q4), up 12% year-over-year\n\t+ Operating margin: 8.2% (Q4), up from 6.9% (Q4 2024)\n\t+ Growth driven by increasing demand for AI transformation projects\n\n**CAUSAL REASONING**\n* Revenue growth in Q4 was driven by:\n\t+ Strong enterprise adoption of AcmeInsight (cause)\n\t+ Improvement in AI-powered analytics platform (mechanism)\n\t+ Increased adoption of AcmeInsight by enterprises (effect)\n* Margin expansion in Q4 was driven by:\n\t+ Operational improvements in Cloud Services (cause)\n\t+ Improved utilization rates in Professional Services (mechanism)\n\t+ Increased operating margin in Cloud Services (effect)\n* Growth in Cloud Services was driven by:\n\t+ Investment in AI research and development (cause)\n\t+ Improvement in AI-powered analytics platform (mechanism)\n\t+ Increased adoption of AcmeInsight by enterprises (effect)\n\n**STRATEGIC**\n* Acquisition of DataFlow Systems for $2.3 billion\n* Launch of AcmeGuard, a new cybersecurity platform, with 340 customers in two months, generating $45 million in revenue\n* Target revenue for AcmeGuard in fiscal 2026: $350 to $400 million\n* Strategic priorities:\n\t+ Leading in cloud\n\t+ Investing in AI\n\t+ Expanding internationally\n\t+ Entering new markets like cybersecurity\n\n**GUIDANCE**\n* Total revenue: $36.5 to $37.5 billion in fiscal 2026, representing 17% to 20% growth\n* Cloud Services revenue growth: approximately 30%\n* Enterprise Software revenue growth: 10% to 12%\n* Professional Services revenue growth: 15%\n* Gross margin: approximately 70% to 71%\n* Operating margin: approximately 21% to 22%\n* Capital expenditure: $3.2 to $3.5 billion, primarily for data center expansion and AI infrastructure\n* Effective tax rate: approximately 19%\n* Diluted share count: approximately 445 million shares\n\n**MANAGEMENT SIGNALS**\n* James Mitchell, CEO: \"We are executing well against our strategic priorities — leading in cloud, investing in AI, expanding internationally, and entering new markets like cybersecurity.\"\n* David Park, CFO: \"We believe there is further room for margin expansion despite the elevated R&D spend.\"\n* Pipeline data: Q1 pipeline is up 22% compared to Q1 last year\n* Strategic framing: \"The enterprise technology landscape continues to evolve rapidly, and we believe ACME is uniquely positioned to help our customers navigate this transformation.\" (James Mitchell)",
+  "structured_claims": [
+    {
+      "claim": "Total revenue for Q4 came in at $8.7 billion, representing 18% year-over-year growth.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "Cloud revenue grew 34% year-over-year to $3.8 billion in Q4, driven by strong enterprise adoption of our AI-powered analytics platform, AcmeInsight.",
+      "confidence": 1,
+      "type": "causal_relationship"
+    },
+    {
+      "claim": "We expect total revenue in the range of $36.5 to $37.5 billion, representing 17% to 20% growth.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "We have invested $1.2 billion in AI research and development this fiscal year, a 60% increase over 2024.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "Our AcmeInsight platform now processes over 2 trillion data points daily, and we've seen a 3x improvement in inference speed compared to last year.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "We see cybersecurity as a significant growth vector going forward, with a revenue target of $350 to $400 million in fiscal 2026 for AcmeGuard.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "We added 2,400 new enterprise customers in the quarter, bringing our total enterprise customer count to over 45,000.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "Customers spending more than $1 million annually with us grew 45% year-over-year to 1,250 accounts.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "We expect DataFlow to contribute approximately $400 million in revenue in fiscal year 2026 and be accretive to earnings by Q3 2026.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "We expect Cloud Services to grow approximately 30%, Enterprise Software to grow 10% to 12%, and Professional Services to grow 15%.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "We returned $1.1 billion to shareholders in Q4 through share repurchases of $800 million and dividends of $300 million.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "We expect gross margin to be approximately 70% to 71%.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "We expect operating margin to be approximately 21% to 22%.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "Capital expenditure for fiscal 2026 is expected to be $3.2 to $3.5 billion, primarily for data center expansion and AI infrastructure.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "Cloud Services delivered an operating margin of 28.3%, up from 24.1% in Q4 2024.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "Enterprise Software operating margin was 32.5%, roughly flat year-over-year.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "We expect Professional Services margins to reach 10% to 12% over the next two to three years as we continue to optimize our delivery model and grow the higher-margin AI services practice.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "Professional Services operating margin was 8.2%, up from 6.9%, reflecting improved utilization rates.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "For the full year, revenue reached $31.2 billion, up 22% compared to fiscal year 2024.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "The Enterprise Software segment delivered $3.1 billion in revenue, up 8% year-over-year.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "Annual recurring revenue for Enterprise Software reached $11.8 billion, with a net retention rate of 118%.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "We launched AcmeGuard, our new cybersecurity platform, in November, and initial adoption has exceeded our internal projections, with 340 customers in two months, generating $45 million in revenue.",
+      "confidence": 1,
+      "type": "quantitative_fact"
+    },
+    {
+      "claim": "We expect our effective tax rate to be approximately 19%.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    },
+    {
+      "claim": "We expect diluted share count of approximately 445 million shares.",
+      "confidence": 1,
+      "type": "forward_guidance"
+    }
+  ],
+  "entities": [
+    {
+      "name": "ACME Corporation",
+      "type": "company",
+      "mentions": 5
+    },
+    {
+      "name": "James Mitchell",
+      "type": "person",
+      "mentions": 10
+    },
+    {
+      "name": "David Park",
+      "type": "person",
+      "mentions": 6
+    },
+    {
+      "name": "Sarah Chen",
+      "type": "person",
+      "mentions": 2
+    },
+    {
+      "name": "AcmeInsight",
+      "type": "product",
+      "mentions": 3
+    },
+    {
+      "name": "AcmeGuard",
+      "type": "product",
+      "mentions": 4
+    },
+    {
+      "name": "DataFlow Systems",
+      "type": "company",
+      "mentions": 2
+    },
+    {
+      "name": "Cloud Services",
+      "type": "segment",
+      "mentions": 6
+    },
+    {
+      "name": "Enterprise Software",
+      "type": "segment",
+      "mentions": 5
+    },
+    {
+      "name": "Professional Services",
+      "type": "segment",
+      "mentions": 4
+    },
+    {
+      "name": "AI",
+      "type": "technology",
+      "mentions": 7
+    },
+    {
+      "name": "cybersecurity",
+      "type": "industry",
+      "mentions": 3
+    },
+    {
+      "name": "APAC",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Europe",
+      "type": "region",
+      "mentions": 2
+    },
+    {
+      "name": "Goldman Sachs",
+      "type": "company",
+      "mentions": 1
+    },
+    {
+      "name": "Morgan Stanley",
+      "type": "company",
+      "mentions": 1
+    },
+    {
+      "name": "JP Morgan",
+      "type": "company",
+      "mentions": 1
+    }
+  ],
+  "relationships": [
+    {
+      "subject": "c3",
+      "predicate": "drives revenue growth in",
+      "object": "c1",
+      "confidence": 0.9
+    },
+    {
+      "subject": "c11",
+      "predicate": "enables improvement in",
+      "object": "c12",
+      "confidence": 0.8
+    },
+    {
+      "subject": "c4",
+      "predicate": "contributes to growth in",
+      "object": "c5",
+      "confidence": 0.85
+    },
+    {
+      "subject": "c28",
+      "predicate": "indicates increasing importance of",
+      "object": "c3",
+      "confidence": 0.9
+    },
+    {
+      "subject": "c14",
+      "predicate": "is based on growth in",
+      "object": "c1",
+      "confidence": 0.8
+    },
+    {
+      "subject": "c8",
+      "predicate": "is part of strategy for",
+      "object": "c10",
+      "confidence": 0.85
+    },
+    {
+      "subject": "c21",
+      "predicate": "indicates commitment to",
+      "object": "c22",
+      "confidence": 0.8
+    },
+    {
+      "subject": "c24",
+      "predicate": "compares to",
+      "object": "c25",
+      "confidence": 0.9
+    }
+  ],
+  "reasoning_anchors": [
+    "Investment in AI research and development → Improvement in AI-powered analytics platform → Increased adoption of AcmeInsight by enterprises → Revenue growth in Q4",
+    "Launch of new cybersecurity platform and expectations for its growth → Contribution of DataFlow to revenue in fiscal 2026 → Growth of AcmeGuard → Future revenue guidance",
+    "Addition of new enterprise customers → Increase in customers spending more than $1 million annually → Revenue growth in Q4",
+    "Operational improvements in Cloud Services and Professional Services → Improved utilization rates in Professional Services → Increased operating margin in Cloud Services → Margin expansion"
+  ],
+  "source_hash": "sha256:a7769cb2df842d64aec1610acaeef4edf572db71850b2079de9fe12a9f6843f1"
+}
